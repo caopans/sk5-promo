@@ -2,6 +2,13 @@
   "items": [
     {
       "icon": "🅱️",
+      "title": "Lite版高级玩法",
+      "desc": "接入ros能让你走多线并隔离",
+      "link": "#",
+      "tag": "VPS"
+    },
+    {
+      "icon": "🅱️",
       "title": "搬瓦工 BandwagonHost",
       "desc": "老牌 VPS，CN2 GIA 线路，建站和落地都稳",
       "link": "https://bwh88.net/aff.php?aff=11351",
