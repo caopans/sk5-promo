@@ -2,10 +2,17 @@
   "items": [
     {
       "icon": "✅️",
-      "title": "Lite版高级玩法",
-      "desc": "接入ros能让你走多线并隔离",
-      "link": "#",
-      "tag": "VPS"
+      "title": "Linebox",
+      "desc": "Lite的下个版本",
+      "link": "https://sk5.cnyjk.com/",
+      "tag": "sk5"
+    },
+    {
+      "icon": "✅️",
+      "title": "Lite",
+      "desc": "Lite在线官方页",
+      "link": "https://lite.cnyjk.com/",
+      "tag": "sk5"
     },
     {
       "icon": "🅱️",
